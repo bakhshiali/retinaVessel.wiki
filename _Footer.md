@@ -1,0 +1,1 @@
+Our Article: https://www.academia.edu/download/96173584/AOWMC-12-00375.pdf
